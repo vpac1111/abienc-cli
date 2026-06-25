@@ -1,0 +1,11 @@
+{
+  "name": "abienc-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "vpac1111",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
